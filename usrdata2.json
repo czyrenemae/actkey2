@@ -19,14 +19,21 @@
     "key": "vector",
     "expirydate": "31-12-2030",
         "Allowoffline": true,
-    "Notes": "mine"
+    "Notes": "TRIAL END 9:30PM, dec 22"
   },
   {
     "device_id": "314abb3649ce3b96",
     "key": "emmanuel",
     "expirydate": "31-12-2030",
         "Allowoffline": true,
-    "Notes": "mine"
+    "Notes": "TRIAL END 9:30PM, dec 22"
+  },
+  {
+    "device_id": "1971ceb8ac96f1cc",
+    "key": "dawin",
+    "expirydate": "31-12-2030",
+        "Allowoffline": true,
+    "Notes": "TRIAL END 9:30PM, dec 22"
   }
   
 ]
