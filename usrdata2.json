@@ -13,6 +13,13 @@
     "expirydate": "31-12-2030",
         "Allowoffline": true,
     "Notes": "mine"
+  },
+  {
+    "device_id": "df7c05e47c0867d3",
+    "key": "vector",
+    "expirydate": "31-12-2030",
+        "Allowoffline": true,
+    "Notes": "mine"
   }
   
 ]
