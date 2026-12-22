@@ -55,6 +55,13 @@
     "expirydate": "31-12-2027",
         "Allowoffline": true,
     "Notes": "TRIAL END 9:30PM, dec 22"
+  },
+  {
+    "device_id": "00f96da68c94be20",
+    "key": "mission",
+    "expirydate": "31-12-2027",
+        "Allowoffline": true,
+    "Notes": "TRIAL END 9:30PM, dec 22"
   }
   
 ]
