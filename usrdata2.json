@@ -48,6 +48,13 @@
     "expirydate": "31-12-2027",
         "Allowoffline": true,
     "Notes": "TRIAL END 9:30PM, dec 22"
+  },
+  {
+    "device_id": "ed0288104aca4259",
+    "key": "pricedump",
+    "expirydate": "31-12-2027",
+        "Allowoffline": true,
+    "Notes": "TRIAL END 9:30PM, dec 22"
   }
   
 ]
