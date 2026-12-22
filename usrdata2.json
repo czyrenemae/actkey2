@@ -62,6 +62,13 @@
     "expirydate": "31-12-2027",
         "Allowoffline": true,
     "Notes": "TRIAL END 9:30PM, dec 22"
+  },
+  {
+    "device_id": "71f293ae0bdddff9",
+    "key": "nobita",
+    "expirydate": "31-12-2027",
+        "Allowoffline": true,
+    "Notes": "TRIAL END 9:30PM, dec 22"
   }
   
 ]
