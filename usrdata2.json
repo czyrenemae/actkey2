@@ -69,6 +69,13 @@
     "expirydate": "31-12-2027",
         "Allowoffline": true,
     "Notes": "PAID"
-  }
+  },
+  {
+    "device_id": "898d3523377d79e0",
+    "key": "jerry",
+    "expirydate": "31-12-2027",
+        "Allowoffline": true,
+    "Notes": "TRIAL END 9:30PM, dec 22"
+  },
   
 ]
