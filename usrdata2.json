@@ -160,6 +160,13 @@
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
+  },
+  {
+    "device_id": "d92e6733f06f1ded",
+    "key": "atuter",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
   }
   
 ]
