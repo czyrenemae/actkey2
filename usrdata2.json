@@ -111,6 +111,20 @@
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL END 9:30PM, dec 23"
+  },
+  {
+    "device_id": "29b4676afe8ac16c",
+    "key": "tagaytayan",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL END 9:30PM, dec 23"
+  },
+  {
+    "device_id": "31129232de53a23c",
+    "key": "kylouie",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL END 9:30PM, dec 23"
   }
   
 ]
