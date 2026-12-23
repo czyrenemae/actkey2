@@ -295,6 +295,34 @@
     "Notes": "TRIAL"
   },
   {
+    "device_id": "26ef83c12615f1a8",
+    "key": "vhylle",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "c4f90f291e946444",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "c4f90f291e946444",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "c4f90f291e946444",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
     "device_id": "c4f90f291e946444",
     "key": "reserve",
     "expirydate": "31-12-2027",
