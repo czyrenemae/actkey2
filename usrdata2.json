@@ -209,6 +209,34 @@
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
+  },
+  {
+    "device_id": "fd5d188f9022689b",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "fd5d188f9022689b",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "fd5d188f9022689b",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "fd5d188f9022689b",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
   }
   
 ]
