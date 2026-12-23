@@ -77,5 +77,40 @@
         "Allowoffline": true,
     "Notes": "TRIAL END 9:30PM, dec 22"
   },
+  {
+    "device_id": "c4f90f291e94643d",
+    "key": "jiemix",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL END 9:30PM, dec 23"
+  },
+  {
+    "device_id": "19525b8a4addfc6c",
+    "key": "kayeefaus",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL END 9:30PM, dec 23"
+  },
+  {
+    "device_id": "7f71c0c6efcad07e",
+    "key": "magdula",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL END 9:30PM, dec 23"
+  },
+  {
+    "device_id": "54b11d7bb4099ed6",
+    "key": "lawama",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL END 9:30PM, dec 23"
+  },
+  {
+    "device_id": "f10dae11ad6e9b2f",
+    "key": "reynaldo",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL END 9:30PM, dec 23"
+  }
   
 ]
