@@ -110,7 +110,7 @@
     "key": "vergara",
     "expirydate": "31-12-2027",
     "Allowoffline": true,
-    "Notes": "TRIAL END 9:30PM, dec 23"
+    "Notes": "PAID 100"
   },
   {
     "device_id": "29b4676afe8ac16c",
@@ -164,6 +164,13 @@
   {
     "device_id": "d92e6733f06f1ded",
     "key": "atuter",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "5f4c11d5b0a5bf7a",
+    "key": "geesam",
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
