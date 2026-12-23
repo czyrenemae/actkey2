@@ -132,6 +132,13 @@
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL END 9:30PM, dec 23"
+  },
+  {
+    "device_id": "e3556fe787644693",
+    "key": "jhunne",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL END 9:30PM, dec 23"
   }
   
 ]
