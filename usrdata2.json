@@ -139,6 +139,20 @@
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "PAID"
+  },
+  {
+    "device_id": "0b720431e7b5b656",
+    "key": "canlas",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "trial"
+  },
+  {
+    "device_id": "314abb3649ce3b96",
+    "key": "emzkie",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "PAID 50"
   }
   
 ]
