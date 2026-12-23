@@ -125,6 +125,13 @@
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL END 9:30PM, dec 23"
+  },
+  {
+    "device_id": "437ddedf3c5b36f0",
+    "key": "belchez",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL END 9:30PM, dec 23"
   }
   
 ]
