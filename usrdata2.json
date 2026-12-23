@@ -181,6 +181,13 @@
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
+  },
+  {
+    "device_id": "75ba7dded3df0de5",
+    "key": "mrel",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
   }
   
 ]
