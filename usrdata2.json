@@ -258,6 +258,13 @@
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
+  },
+  {
+    "device_id": "c4f90f291e94643d",
+    "key": "jovenal",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
   }
   
 ]
