@@ -198,7 +198,7 @@
   {
     "device_id": "cb610ed2df68e932",
     "key": "micscags",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2025",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
@@ -289,28 +289,28 @@
   {
     "device_id": "63446cf7bc77982e",
     "key": "karugtong",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2025",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "26ef83c12615f1a8",
     "key": "vhylle",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2025",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "c58eeea29b18cb52",
     "key": "multiverse",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2025",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "540c65a3cd8231a1",
     "key": "cuenta",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2025",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
