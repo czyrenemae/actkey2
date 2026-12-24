@@ -1,12 +1,5 @@
 [
   {
-    "device_id": "ded28c906b8fa6b3",
-    "key": "lopez",
-    "expirydate": "31-12-2025",
-    "Allowoffline": true,
-    "Notes": "need to pay 100"
-  },
-  {
     "device_id": "71f293ae0bdddff9",
     "key": "nobita",
     "expirydate": "31-12-2027",
@@ -44,6 +37,13 @@
   {
     "device_id": "e6c32a5955c3203b",
     "key": "yukata",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "PAID 100"
+  },
+  {
+    "device_id": "f50233fc5b776cd0",
+    "key": "bacongco",
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "PAID 100"
@@ -306,13 +306,6 @@
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
-  },
-  {
-    "device_id": "f50233fc5b776cd0",
-    "key": "bacongco",
-    "expirydate": "31-12-2027",
-    "Allowoffline": true,
-    "Notes": "PAID 100"
   },
   {
     "device_id": "540c65a3cd8231a1",
