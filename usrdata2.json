@@ -56,6 +56,34 @@
     "Notes": "PAID 100"
   },
   {
+    "device_id": "6892241954bc15b3",
+    "key": "cabuang",
+    "expirydate": "31-12-2025",
+    "Allowoffline": true,
+    "Notes": "PAID 100"
+  },
+  {
+    "device_id": "758ab7ba468194cc",
+    "key": "karugtongtablet",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "PAID 100"
+  },
+  {
+    "device_id": "6e8e6b0a4420b6c0",
+    "key": "palacay",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "PAID 100"
+  },
+  {
+    "device_id": "ed0288104aca4259",
+    "key": "pricedump",
+    "expirydate": "31-12-2028",
+        "Allowoffline": true,
+    "Notes": "PAID 100"
+  },
+  {
     "device_id": "df7c05e47c0867d3",
     "key": "vector",
     "expirydate": "31-12-2025",
@@ -86,13 +114,6 @@
   {
     "device_id": "218f0dbac4716254",
     "key": "crispin",
-    "expirydate": "31-12-2025",
-        "Allowoffline": true,
-    "Notes": "TRIAL END 9:30PM, dec 22"
-  },
-  {
-    "device_id": "ed0288104aca4259",
-    "key": "pricedump",
     "expirydate": "31-12-2025",
         "Allowoffline": true,
     "Notes": "TRIAL END 9:30PM, dec 22"
@@ -217,13 +238,6 @@
     "Notes": "TRIAL"
   },
   {
-    "device_id": "6892241954bc15b3",
-    "key": "cabuang",
-    "expirydate": "31-12-2025",
-    "Allowoffline": true,
-    "Notes": "PAID 100"
-  },
-  {
     "device_id": "bed4b325797e6f19",
     "key": "rolenart",
     "expirydate": "31-12-2025",
@@ -315,25 +329,11 @@
     "Notes": "TRIAL"
   },
   {
-    "device_id": "758ab7ba468194cc",
-    "key": "karugtongtablet",
-    "expirydate": "31-12-2027",
-    "Allowoffline": true,
-    "Notes": "PAID 100"
-  },
-  {
     "device_id": "5f8e1981fd91bf39",
     "key": "pogiytofficial",
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
-  },
-  {
-    "device_id": "6e8e6b0a4420b6c0",
-    "key": "palacay",
-    "expirydate": "31-12-2027",
-    "Allowoffline": true,
-    "Notes": "PAID 100"
   },
   {
     "device_id": "2f11be8c8c822015",
