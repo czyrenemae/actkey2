@@ -357,8 +357,8 @@
     "Notes": "TRIAL"
   },
   {
-    "device_id": "540c65a3cd823444",
-    "key": "reserve",
+    "device_id": "f57aeb54f9d87abe",
+    "key": "dimaculangan",
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
@@ -370,5 +370,33 @@
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
+  {
+    "device_id": "540c65a3cd823444",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "540c65a3cd82333",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "540c65a3cd8222",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "540c65a3cd823111",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  }
   
 ]
