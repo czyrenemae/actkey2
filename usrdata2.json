@@ -98,6 +98,13 @@
     "Notes": "PAID 200"
   },
   {
+    "device_id": "ee3eeb99ee2c0194",
+    "key": "jayaldrin",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "PAID 100"
+  },
+  {
     "device_id": "5f8e1981fd91bf39",
     "key": "pogiytofficial",
     "expirydate": "31-12-2024",
@@ -149,13 +156,6 @@
   {
     "device_id": "6d80625e75da54ad",
     "key": "abasolo",
-    "expirydate": "31-12-2027",
-    "Allowoffline": true,
-    "Notes": "TRIAL"
-  },
-  {
-    "device_id": "ee3eeb99ee2c0194",
-    "key": "jayaldrin",
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
