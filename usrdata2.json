@@ -105,6 +105,20 @@
     "Notes": "PAID 100"
   },
   {
+    "device_id": "8a1547e2e1efeb1d",
+    "key": "fedelito",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "PAID 100"
+  },
+  {
+    "device_id": "b73bfe9b4ad62c9e",
+    "key": "bulan",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "GIFT"
+  },
+  {
     "device_id": "5f8e1981fd91bf39",
     "key": "pogiytofficial",
     "expirydate": "31-12-2024",
@@ -140,13 +154,6 @@
     "Notes": "TRIAL"
   },
   {
-    "device_id": "8a1547e2e1efeb1d",
-    "key": "fedelito",
-    "expirydate": "31-12-2027",
-    "Allowoffline": true,
-    "Notes": "TRIAL"
-  },
-  {
     "device_id": "d18a11fb6c264226",
     "key": "medeiros",
     "expirydate": "31-12-2027",
@@ -159,13 +166,6 @@
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
-  },
-  {
-    "device_id": "b73bfe9b4ad62c9e",
-    "key": "bulan",
-    "expirydate": "31-12-2027",
-    "Allowoffline": true,
-    "Notes": "GIFT"
   },
 {
     "device_id": "540c65a3cd82344",
