@@ -91,6 +91,13 @@
     "Notes": "PAID 100"
   },
   {
+    "device_id": "2e5cb131b3e9795e",
+    "key": "brianreyes",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "PAID 200"
+  },
+  {
     "device_id": "5f8e1981fd91bf39",
     "key": "pogiytofficial",
     "expirydate": "31-12-2024",
@@ -128,13 +135,6 @@
   {
     "device_id": "8a1547e2e1efeb1d",
     "key": "fedelito",
-    "expirydate": "31-12-2027",
-    "Allowoffline": true,
-    "Notes": "TRIAL"
-  },
-  {
-    "device_id": "2e5cb131b3e9795e",
-    "key": "brianreyes",
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
