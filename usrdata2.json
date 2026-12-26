@@ -203,7 +203,28 @@
     "Notes": "TRIAL"
   },
   {
-    "device_id": "540c65a3cd82366",
+    "device_id": "59ce5346025278fe",
+    "key": "sabaldana",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  }
+  {
+    "device_id": "11",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "22",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "33",
     "key": "reserve",
     "expirydate": "31-12-2027",
     "Allowoffline": true,
