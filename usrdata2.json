@@ -147,11 +147,47 @@
     "Notes": "TRIAL"
   },
   {
-    "device_id": "540c65a3cd823111",
+    "device_id": "6d80625e75da54ad",
+    "key": "abasolo",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "540c65a3cd82322",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "540c65a3cd82333",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+{
+    "device_id": "540c65a3cd82344",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "540c65a3cd82355",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "540c65a3cd82366",
     "key": "reserve",
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
   }
+  
   
 ]
